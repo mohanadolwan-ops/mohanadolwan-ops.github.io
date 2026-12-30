@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohanadolwan-ops.github.io/sitemap.xml

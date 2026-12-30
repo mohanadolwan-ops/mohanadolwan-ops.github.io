@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-default-theme="system">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Mohanad Olwan — Frontend Web Developer</title>
+    <meta name="description" content="Personal portfolio of Mohanad Olwan, a frontend web developer from Gaza. Projects, skills and web development services.">
+    <link rel="canonical" href="https://mohanadolwan-ops.github.io/en/">
+            <link rel="alternate" hreflang="en" href="https://mohanadolwan-ops.github.io/en/">
+            <link rel="alternate" hreflang="ar" href="https://mohanadolwan-ops.github.io/ar/">
+        <link rel="alternate" hreflang="x-default" href="https://mohanadolwan-ops.github.io/ar/">
+
+    
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mohanad Olwan">
+    <meta property="og:title" content="Mohanad Olwan — Frontend Web Developer">
+    <meta property="og:description" content="Personal portfolio of Mohanad Olwan, a frontend web developer from Gaza. Projects, skills and web development services.">
+    <meta property="og:url" content="https://mohanadolwan-ops.github.io/en/">
+    <meta property="og:locale" content="en_US">
+            <meta property="og:image" content="https://mohanadolwan-ops.github.io/images/og-image.jpg">
+        <meta name="twitter:image" content="https://mohanadolwan-ops.github.io/images/og-image.jpg">
+        <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohanad Olwan — Frontend Web Developer">
+    <meta name="twitter:description" content="Personal portfolio of Mohanad Olwan, a frontend web developer from Gaza. Projects, skills and web development services.">
+
+    <meta name="theme-color" content="#05070D" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#F5F7FC" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+    
+    <script nonce="GphLIa91sE86OI0PVLTfaV56hhVCX20zVKX4zlZg">
+        (function () {
+            try {
+                var root = document.documentElement;
+                var saved = localStorage.getItem('theme');
+                var mode = saved === 'light' || saved === 'dark' ? saved : (root.dataset.defaultTheme || 'system');
+                var dark = mode === 'dark' || (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+                root.classList.toggle('dark', dark);
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="preload" as="style" href="/build/assets/app-Cs3-XbGQ.css" nonce="GphLIa91sE86OI0PVLTfaV56hhVCX20zVKX4zlZg" /><link rel="modulepreload" as="script" href="/build/assets/app-B8QzHt5r.js" nonce="GphLIa91sE86OI0PVLTfaV56hhVCX20zVKX4zlZg" /><link rel="modulepreload" as="script" href="/build/assets/theme-wkcVLGQY.js" nonce="GphLIa91sE86OI0PVLTfaV56hhVCX20zVKX4zlZg" /><link rel="stylesheet" href="/build/assets/app-Cs3-XbGQ.css" nonce="GphLIa91sE86OI0PVLTfaV56hhVCX20zVKX4zlZg" /><script type="module" src="/build/assets/app-B8QzHt5r.js" nonce="GphLIa91sE86OI0PVLTfaV56hhVCX20zVKX4zlZg"></script>            <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohanad Olwan","jobTitle":"Frontend Web Developer","description":"I am Mohanad Olwan, a web developer who builds modern digital experiences that combine appealing design, solid performance and ease of use. I develop interactive, well-organised web interfaces, and I keep improving my skills by building practical projects that offer real solutions.","url":"https://mohanadolwan-ops.github.io/en","image":"https://mohanadolwan-ops.github.io/images/mohanad.webp","address":{"@type":"PostalAddress","addressLocality":"Gaza, Palestine"},"sameAs":["https://github.com/mohanadolwan-ops","https://www.instagram.com/mohanad__abed","https://mostaql.com/u/mohanad_olwan"]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header id="site-header" class="site-header">
+    <div class="container-x flex h-[4.5rem] items-center justify-between gap-4">
+        <a href="/en/" class="flex items-center gap-2 text-lg font-bold tracking-[0.18em]" aria-label="Mohanad Olwan">
+            <span dir="ltr">MOHANAD</span>
+            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20" aria-hidden="true"></span>
+        </a>
+
+        <nav class="hidden items-center gap-7 lg:flex" aria-label="Main navigation">
+                            <a href="/en/"
+                   class="nav-link"
+                    data-nav-link data-section="top" >Home</a>
+                            <a href="/en/#about"
+                   class="nav-link"
+                    data-nav-link data-section="about" >About</a>
+                            <a href="/en/#skills"
+                   class="nav-link"
+                    data-nav-link data-section="skills" >Skills</a>
+                            <a href="/en/#projects"
+                   class="nav-link"
+                    data-nav-link data-section="projects" >Projects</a>
+                            <a href="/en/#services"
+                   class="nav-link"
+                    data-nav-link data-section="services" >Services</a>
+                            <a href="/en/#contact"
+                   class="nav-link"
+                    data-nav-link data-section="contact" >Contact</a>
+                    </nav>
+
+        <div class="flex items-center gap-2">
+            <a href="/ar/"
+               data-lang-switch
+               hreflang="ar"
+               lang="ar"
+               class="inline-flex h-10 items-center gap-2 rounded-full border border-line px-4 text-sm font-semibold transition hover:bg-fg/5"
+               aria-label="Switch the site language to Arabic">
+                <i data-lucide="languages" class="size-4" aria-hidden="true"></i>
+                <span>العربية</span>
+            </a>
+
+            <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Switch between light and dark mode">
+                <i data-lucide="moon" class="size-[18px] dark:hidden" aria-hidden="true"></i>
+                <i data-lucide="sun" class="hidden size-[18px] dark:block" aria-hidden="true"></i>
+            </button>
+
+            <button type="button" class="icon-btn lg:hidden" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+                <i data-lucide="menu" data-open-icon class="size-5" aria-hidden="true"></i>
+                <i data-lucide="x" data-close-icon hidden class="size-5" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="border-t border-line bg-bg/95 backdrop-blur-xl lg:hidden">
+        <nav class="container-x flex flex-col py-4" aria-label="Main navigation">
+                            <a href="/en/" class="border-b border-line py-4 text-lg font-semibold last:border-0">Home</a>
+                            <a href="/en/#about" class="border-b border-line py-4 text-lg font-semibold last:border-0">About</a>
+                            <a href="/en/#skills" class="border-b border-line py-4 text-lg font-semibold last:border-0">Skills</a>
+                            <a href="/en/#projects" class="border-b border-line py-4 text-lg font-semibold last:border-0">Projects</a>
+                            <a href="/en/#services" class="border-b border-line py-4 text-lg font-semibold last:border-0">Services</a>
+                            <a href="/en/#contact" class="border-b border-line py-4 text-lg font-semibold last:border-0">Contact</a>
+                    </nav>
+    </div>
+</header>
+
+    <main id="main" data-page>
+            <section id="top" class="hero relative isolate overflow-hidden" aria-labelledby="hero-title" data-hero>
+    <div class="hero-bg" aria-hidden="true"></div>
+
+            <figure class="hero-media" data-hero-portrait>
+            <img src="/images/mohanad.webp"
+                 alt="Portrait of Mohanad Olwan"
+                 width="1402" height="1122"
+                 fetchpriority="high">
+        </figure>
+    
+    
+    <canvas class="hero-canvas" data-hero-canvas aria-hidden="true"></canvas>
+
+    <div class="container-x hero-inner relative z-10">
+        <div class="hero-copy">
+                            <p class="availability" data-hero-fade>
+                    <span class="availability-dot" aria-hidden="true"></span>
+                    Available for new projects
+                </p>
+            
+            <p class="eyebrow mt-6" data-hero-fade>Hello, I am</p>
+
+            <h1 id="hero-title" class="display mt-5 text-[clamp(3rem,9vw,6.75rem)]" data-hero-title>Mohanad Olwan</h1>
+
+            <p class="mt-6 text-xl font-semibold sm:text-2xl" data-hero-fade>Frontend Web Developer</p>
+
+                            <p class="mt-5 max-w-xl text-lg leading-relaxed text-muted" data-hero-fade>
+                    I am Mohanad Olwan, a web developer who builds modern digital experiences that combine appealing design, solid performance and ease of use. I develop interactive, well-organised web interfaces, and I keep improving…
+                </p>
+            
+            <div class="mt-9 flex flex-wrap items-center gap-3" data-hero-fade>
+                <a href="#projects" class="btn btn-primary" data-cursor>
+                    View my work
+                    <i data-lucide="arrow-right" class="size-4 rtl:-scale-x-100" aria-hidden="true"></i>
+                </a>
+                                <a href="#contact" class="btn btn-ghost" data-cursor>Get in touch</a>
+            </div>
+
+                            <ul class="mt-8 flex items-center gap-3" data-hero-fade aria-label="Find me online">
+                                            <li>
+                            <a href="https://github.com/mohanadolwan-ops" target="_blank" rel="noopener noreferrer" class="social-btn" data-cursor
+                               aria-label="GitHub">
+                                                                    <svg class="size-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+</svg>
+                                                                <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://www.instagram.com/mohanad__abed" target="_blank" rel="noopener noreferrer" class="social-btn" data-cursor
+                               aria-label="Instagram">
+                                                                    <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <rect x="3" y="3" width="18" height="18" rx="5.2"/>
+    <circle cx="12" cy="12" r="4.1"/>
+    <circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/>
+</svg>
+                                                                <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                                    </ul>
+            
+            
+            <dl class="hero-stats mt-10 grid max-w-lg grid-cols-3 gap-6 border-t border-line pt-8" data-hero-fade>
+                <div class="hero-stat">
+                    <dt>Featured projects</dt>
+                    <dd class="stat-number" dir="ltr">03</dd>
+                </div>
+                <div class="hero-stat">
+                    <dt>Technologies &amp; tools</dt>
+                    <dd class="stat-number" dir="ltr">11</dd>
+                </div>
+                                    <div class="hero-stat">
+                        <dt>Based in</dt>
+                        <dd class="text-lg font-semibold leading-tight sm:text-xl">Gaza, Palestine</dd>
+                    </div>
+                            </dl>
+        </div>
+    </div>
+
+            <div class="marquee relative z-10" aria-hidden="true">
+            <div class="marquee-track">
+                                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            HTML5
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            CSS3
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            JavaScript
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            Tailwind CSS
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            Bootstrap
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            React
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            PHP
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            Laravel
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            MySQL
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            Git
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            GitHub
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                                                                <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            HTML5
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            CSS3
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            JavaScript
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            Tailwind CSS
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            Bootstrap
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            React
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            PHP
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            Laravel
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            MySQL
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            Git
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                            <span class="display flex items-center gap-10 whitespace-nowrap text-2xl text-muted sm:text-3xl">
+                            GitHub
+                            <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20"></span>
+                        </span>
+                                                </div>
+        </div>
+    </section>
+    <section id="about" class="section" aria-labelledby="about-title">
+    <div class="container-x">
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+    <div class="max-w-2xl">
+        <p class="eyebrow" data-reveal>About me</p>
+        <h2 class="display mt-4 text-[clamp(2rem,5vw,3.5rem)]" data-split>Building thoughtful, fast and friendly web experiences.</h2>
+            </div>
+
+            <span class="section-index" aria-hidden="true" dir="ltr">01</span>
+    </div>
+
+        <div class="mt-14 grid gap-10 lg:grid-cols-12">
+            <div class="space-y-10 lg:col-span-7">
+                                    <p class="text-xl leading-relaxed sm:text-2xl" data-reveal>I am Mohanad Olwan, a web developer who builds modern digital experiences that combine appealing design, solid performance and ease of use. I develop interactive, well-organised web interfaces, and I keep improving my skills by building practical projects that offer real solutions.</p>
+                
+                <div class="grid gap-5 sm:grid-cols-3">
+                                            <div class="card p-6" data-reveal>
+                            <h3 class="text-base font-bold">Why web development</h3>
+                            <p class="mt-3 text-sm leading-relaxed text-muted">I enjoy turning ideas into interfaces that feel clear and work well on every screen, from the structure of the page to the smallest interaction.</p>
+                        </div>
+                                            <div class="card p-6" data-reveal>
+                            <h3 class="text-base font-bold">How I work</h3>
+                            <p class="mt-3 text-sm leading-relaxed text-muted">I start by understanding the goal, plan the structure, then build with clean, organised code and test on real screen sizes before delivery.</p>
+                        </div>
+                                            <div class="card p-6" data-reveal>
+                            <h3 class="text-base font-bold">My goal</h3>
+                            <p class="mt-3 text-sm leading-relaxed text-muted">To keep growing as a developer and to build practical projects that offer real solutions.</p>
+                        </div>
+                                    </div>
+            </div>
+
+            <aside class="lg:col-span-5" aria-label="At a glance">
+                <div class="card p-7 sm:p-8" data-reveal>
+                    <h3 class="text-sm font-semibold text-muted">At a glance</h3>
+                    <dl class="mt-6 divide-y divide-line">
+                        <div class="flex items-baseline justify-between gap-6 py-4 first:pt-0">
+                            <dt class="text-sm text-muted">Name</dt>
+                            <dd class="text-end font-semibold">Mohanad Olwan</dd>
+                        </div>
+                        <div class="flex items-baseline justify-between gap-6 py-4">
+                            <dt class="text-sm text-muted">Role</dt>
+                            <dd class="text-end font-semibold">Frontend Web Developer</dd>
+                        </div>
+                                                    <div class="flex items-baseline justify-between gap-6 py-4">
+                                <dt class="text-sm text-muted">Location</dt>
+                                <dd class="text-end font-semibold">Gaza, Palestine</dd>
+                            </div>
+                                                                            <div class="flex items-baseline justify-between gap-6 py-4 last:pb-0">
+                                <dt class="text-sm text-muted">GitHub</dt>
+                                <dd class="text-end font-semibold" dir="ltr">
+                                    <a href="https://github.com/mohanadolwan-ops" target="_blank" rel="noopener noreferrer" class="hover:underline">&#64;mohanadolwan-ops</a>
+                                </dd>
+                            </div>
+                                            </dl>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+    <section id="skills" class="section bg-bg-alt" aria-labelledby="skills-title">
+        <div class="container-x">
+            <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+    <div class="max-w-2xl">
+        <p class="eyebrow" data-reveal>Skills &amp; technologies</p>
+        <h2 class="display mt-4 text-[clamp(2rem,5vw,3.5rem)]" data-split>The tools I work with</h2>
+                    <p class="muted mt-5 text-lg text-muted" data-reveal>A snapshot of the technologies I use to build for the web.</p>
+            </div>
+
+            <span class="section-index" aria-hidden="true" dir="ltr">02</span>
+    </div>
+
+            <div class="mt-14 grid items-start gap-6 md:grid-cols-2 lg:grid-cols-3">
+                                    
+                    <div class="card p-7" data-reveal>
+                        <h3 class="text-sm font-semibold text-muted">Frontend</h3>
+
+                        <ul class="mt-6 flex flex-wrap gap-2.5">
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">HTML5</span>
+                                                                    </li>
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">CSS3</span>
+                                                                    </li>
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">JavaScript</span>
+                                                                    </li>
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">Tailwind CSS</span>
+                                                                    </li>
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">Bootstrap</span>
+                                                                    </li>
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">React</span>
+                                                                            <span class="rounded-full bg-pop px-2 py-0.5 text-xs font-bold text-pop-fg">Basic level</span>
+                                                                    </li>
+                                                    </ul>
+                    </div>
+                                    
+                    <div class="card p-7" data-reveal>
+                        <h3 class="text-sm font-semibold text-muted">Backend</h3>
+
+                        <ul class="mt-6 flex flex-wrap gap-2.5">
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">PHP</span>
+                                                                    </li>
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">Laravel</span>
+                                                                    </li>
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">MySQL</span>
+                                                                    </li>
+                                                    </ul>
+                    </div>
+                                    
+                    <div class="card p-7" data-reveal>
+                        <h3 class="text-sm font-semibold text-muted">Tools</h3>
+
+                        <ul class="mt-6 flex flex-wrap gap-2.5">
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">Git</span>
+                                                                    </li>
+                                                            <li class="inline-flex items-center gap-2 rounded-full border border-line bg-bg px-4 py-2 text-sm font-semibold">
+                                    <span dir="ltr">GitHub</span>
+                                                                    </li>
+                                                    </ul>
+                    </div>
+                                                </div>
+        </div>
+    </section>
+    <section id="projects" class="section" aria-labelledby="projects-title">
+    <div class="container-x">
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+    <div class="max-w-2xl">
+        <p class="eyebrow" data-reveal>Selected work</p>
+        <h2 class="display mt-4 text-[clamp(2rem,5vw,3.5rem)]" data-split>Projects</h2>
+                    <p class="muted mt-5 text-lg text-muted" data-reveal>A few things I have built. Every project links to its source code on GitHub.</p>
+            </div>
+
+            <span class="section-index" aria-hidden="true" dir="ltr">03</span>
+    </div>
+
+                    <div class="mt-14 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+                                    <article class="project-card" data-reveal>
+    <div data-img-reveal>
+        <div class="project-cover">
+            <img src="/images/projects/crud-cover.webp"
+             alt="Simple CRUD"
+             width="1200" height="900"
+              loading="lazy" decoding="async" >
+    </div>
+    </div>
+
+    <div class="flex flex-1 flex-col p-6">
+        <div class="flex items-start justify-between gap-4">
+            <h3 class="display text-2xl">
+                
+                <a href="/en/works/simple-crud/" class="after:absolute after:inset-0 after:content-['']">Simple CRUD</a>
+            </h3>
+            <span data-card-arrow class="flex size-10 shrink-0 items-center justify-center rounded-full bg-pop text-pop-fg" aria-hidden="true">
+                <i data-lucide="arrow-up-right" class="size-5 rtl:-scale-x-100"></i>
+            </span>
+        </div>
+
+                    <p class="mt-3 text-muted">A product management system: add products, see their totals, search, update and delete.</p>
+        
+        
+        <div class="relative z-10 mt-auto flex flex-wrap items-center gap-2 pt-6">
+                            <a href="https://github.com/mohanadolwan-ops/Simple-CRUD" target="_blank" rel="noopener noreferrer" class="card-link">
+                    <svg class="size-5 size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+</svg>
+ GitHub
+                    <span class="sr-only">(opens in a new tab)</span>
+                </a>
+                        
+                        <span class="ms-auto text-sm font-semibold text-muted">Project details</span>
+        </div>
+    </div>
+</article>
+                                    <article class="project-card" data-reveal>
+    <div data-img-reveal>
+        <div class="project-cover">
+            <img src="/images/projects/redstore-cover.webp"
+             alt="RedStore"
+             width="1200" height="900"
+              loading="lazy" decoding="async" >
+    </div>
+    </div>
+
+    <div class="flex flex-1 flex-col p-6">
+        <div class="flex items-start justify-between gap-4">
+            <h3 class="display text-2xl">
+                
+                <a href="/en/works/redstore/" class="after:absolute after:inset-0 after:content-['']">RedStore</a>
+            </h3>
+            <span data-card-arrow class="flex size-10 shrink-0 items-center justify-center rounded-full bg-pop text-pop-fg" aria-hidden="true">
+                <i data-lucide="arrow-up-right" class="size-5 rtl:-scale-x-100"></i>
+            </span>
+        </div>
+
+                    <p class="mt-3 text-muted">An online sports store interface: products, product details, cart and login pages.</p>
+        
+        
+        <div class="relative z-10 mt-auto flex flex-wrap items-center gap-2 pt-6">
+                        
+                        <span class="ms-auto text-sm font-semibold text-muted">Project details</span>
+        </div>
+    </div>
+</article>
+                                    <article class="project-card" data-reveal>
+    <div data-img-reveal>
+        <div class="project-cover">
+            <img src="/images/projects/leaves-cover.webp"
+             alt="Falling leaves animation"
+             width="1200" height="900"
+              loading="lazy" decoding="async" >
+    </div>
+    </div>
+
+    <div class="flex flex-1 flex-col p-6">
+        <div class="flex items-start justify-between gap-4">
+            <h3 class="display text-2xl">
+                
+                <a href="/en/works/falling-leaves/" class="after:absolute after:inset-0 after:content-['']">Falling leaves animation</a>
+            </h3>
+            <span data-card-arrow class="flex size-10 shrink-0 items-center justify-center rounded-full bg-pop text-pop-fg" aria-hidden="true">
+                <i data-lucide="arrow-up-right" class="size-5 rtl:-scale-x-100"></i>
+            </span>
+        </div>
+
+                    <p class="mt-3 text-muted">An animated stream of falling leaves with a settings panel to tune the motion.</p>
+        
+        
+        <div class="relative z-10 mt-auto flex flex-wrap items-center gap-2 pt-6">
+                        
+                        <span class="ms-auto text-sm font-semibold text-muted">Project details</span>
+        </div>
+    </div>
+</article>
+                            </div>
+            </div>
+</section>
+    <section id="services" class="section bg-bg-alt" aria-labelledby="services-title">
+        <div class="container-x">
+            <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+    <div class="max-w-2xl">
+        <p class="eyebrow" data-reveal>Services</p>
+        <h2 class="display mt-4 text-[clamp(2rem,5vw,3.5rem)]" data-split>How I can help</h2>
+                    <p class="muted mt-5 text-lg text-muted" data-reveal>What I can build for you, described honestly and without exaggeration.</p>
+            </div>
+
+            <span class="section-index" aria-hidden="true" dir="ltr">04</span>
+    </div>
+
+            <div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                                    <article class="card flex flex-col p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl" data-reveal>
+                        <div class="flex items-center justify-between">
+                            <span class="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-fg">
+                                <i data-lucide="code" class="size-6" aria-hidden="true"></i>
+                            </span>
+                            <span class="display text-3xl text-muted/50" aria-hidden="true" dir="ltr">01</span>
+                        </div>
+                        <h3 class="display mt-7 text-2xl">Frontend Web Development</h3>
+                                                    <p class="mt-3 leading-relaxed text-muted">Building clean, well-organised user interfaces with HTML, CSS and JavaScript that are easy to read, maintain and extend.</p>
+                                            </article>
+                                    <article class="card flex flex-col p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl" data-reveal>
+                        <div class="flex items-center justify-between">
+                            <span class="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-fg">
+                                <i data-lucide="smartphone" class="size-6" aria-hidden="true"></i>
+                            </span>
+                            <span class="display text-3xl text-muted/50" aria-hidden="true" dir="ltr">02</span>
+                        </div>
+                        <h3 class="display mt-7 text-2xl">Responsive Website Development</h3>
+                                                    <p class="mt-3 leading-relaxed text-muted">Websites that reorganise themselves properly for phones, tablets and desktops instead of simply shrinking.</p>
+                                            </article>
+                                    <article class="card flex flex-col p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl" data-reveal>
+                        <div class="flex items-center justify-between">
+                            <span class="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-fg">
+                                <i data-lucide="rocket" class="size-6" aria-hidden="true"></i>
+                            </span>
+                            <span class="display text-3xl text-muted/50" aria-hidden="true" dir="ltr">03</span>
+                        </div>
+                        <h3 class="display mt-7 text-2xl">Landing Page Development</h3>
+                                                    <p class="mt-3 leading-relaxed text-muted">Focused single-page sites that present a product, service or idea clearly and guide visitors to one action.</p>
+                                            </article>
+                                    <article class="card flex flex-col p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl" data-reveal>
+                        <div class="flex items-center justify-between">
+                            <span class="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-fg">
+                                <i data-lucide="layout-template" class="size-6" aria-hidden="true"></i>
+                            </span>
+                            <span class="display text-3xl text-muted/50" aria-hidden="true" dir="ltr">04</span>
+                        </div>
+                        <h3 class="display mt-7 text-2xl">Website UI Implementation</h3>
+                                                    <p class="mt-3 leading-relaxed text-muted">Turning an existing design into accurate, responsive pages that stay faithful to the original layout.</p>
+                                            </article>
+                                    <article class="card flex flex-col p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl" data-reveal>
+                        <div class="flex items-center justify-between">
+                            <span class="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-fg">
+                                <i data-lucide="mouse-pointer-click" class="size-6" aria-hidden="true"></i>
+                            </span>
+                            <span class="display text-3xl text-muted/50" aria-hidden="true" dir="ltr">05</span>
+                        </div>
+                        <h3 class="display mt-7 text-2xl">JavaScript Interactions</h3>
+                                                    <p class="mt-3 leading-relaxed text-muted">Menus, forms, filters and small interactions written in plain JavaScript that make a page feel alive without slowing it down.</p>
+                                            </article>
+                            </div>
+        </div>
+    </section>
+    <section id="process" class="section band" aria-labelledby="process-title">
+    <div class="container-x grid gap-14 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+            <div class="lg:sticky lg:top-28">
+                <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between !flex-col !items-start">
+    <div class="max-w-2xl">
+        <p class="eyebrow" data-reveal>My process</p>
+        <h2 class="display mt-4 text-[clamp(2rem,5vw,3.5rem)]" data-split>From idea to delivery</h2>
+            </div>
+
+            <span class="section-index" aria-hidden="true" dir="ltr">05</span>
+    </div>
+            </div>
+        </div>
+
+        <ol class="lg:col-span-7">
+                            <li class="timeline-step" data-reveal>
+                    
+                    <span class="timeline-dot">1</span>
+                    <h3 class="display text-2xl">Understanding the Idea</h3>
+                    <p class="muted mt-2 max-w-lg leading-relaxed">We talk through the goal, the audience and what the finished site should achieve.</p>
+                </li>
+                            <li class="timeline-step" data-reveal>
+                    
+                    <span class="timeline-dot">2</span>
+                    <h3 class="display text-2xl">Planning</h3>
+                    <p class="muted mt-2 max-w-lg leading-relaxed">I outline the pages, content and features, and agree on what is delivered and when.</p>
+                </li>
+                            <li class="timeline-step" data-reveal>
+                    
+                    <span class="timeline-dot">3</span>
+                    <h3 class="display text-2xl">Design &amp; Structure</h3>
+                    <p class="muted mt-2 max-w-lg leading-relaxed">I define the layout, the visual style and the structure of the code before building.</p>
+                </li>
+                            <li class="timeline-step" data-reveal>
+                    
+                    <span class="timeline-dot">4</span>
+                    <h3 class="display text-2xl">Development</h3>
+                    <p class="muted mt-2 max-w-lg leading-relaxed">I build the pages with clean HTML, CSS and JavaScript, step by step.</p>
+                </li>
+                            <li class="timeline-step" data-reveal>
+                    
+                    <span class="timeline-dot">5</span>
+                    <h3 class="display text-2xl">Testing</h3>
+                    <p class="muted mt-2 max-w-lg leading-relaxed">I check the result on different screen sizes and browsers and fix what I find.</p>
+                </li>
+                            <li class="timeline-step" data-reveal>
+                    
+                    <span class="timeline-dot">6</span>
+                    <h3 class="display text-2xl">Delivery</h3>
+                    <p class="muted mt-2 max-w-lg leading-relaxed">I hand over the finished work and make sure you know how to use it.</p>
+                </li>
+                    </ol>
+    </div>
+</section>
+    <section id="contact" class="section" aria-labelledby="contact-title">
+    <div class="container-x">
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+    <div class="max-w-2xl">
+        <p class="eyebrow" data-reveal>Contact</p>
+        <h2 class="display mt-4 text-[clamp(2rem,5vw,3.5rem)]" data-split>Let us talk about your project</h2>
+                    <p class="muted mt-5 text-lg text-muted" data-reveal>Send me a message with the form, or find me on my professional profiles.</p>
+            </div>
+
+            <span class="section-index" aria-hidden="true" dir="ltr">06</span>
+    </div>
+
+        <div class="mt-14 grid gap-10 lg:grid-cols-12">
+            <div class="space-y-4 lg:col-span-5" data-reveal>
+                <h3 class="text-sm font-semibold text-muted">Find me online</h3>
+
+                <ul class="space-y-3">
+                                            <li>
+                            <a href="https://github.com/mohanadolwan-ops" target="_blank" rel="noopener noreferrer"
+                               class="card flex items-center justify-between gap-4 p-5 font-semibold transition hover:-translate-y-0.5 hover:shadow-lg">
+                                <span class="inline-flex items-center gap-3">
+                                                                            <svg class="size-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+</svg>
+                                                                        GitHub
+                                </span>
+                                <i data-lucide="arrow-up-right" class="size-5 rtl:-scale-x-100" aria-hidden="true"></i>
+                                <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://www.instagram.com/mohanad__abed" target="_blank" rel="noopener noreferrer"
+                               class="card flex items-center justify-between gap-4 p-5 font-semibold transition hover:-translate-y-0.5 hover:shadow-lg">
+                                <span class="inline-flex items-center gap-3">
+                                                                            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <rect x="3" y="3" width="18" height="18" rx="5.2"/>
+    <circle cx="12" cy="12" r="4.1"/>
+    <circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/>
+</svg>
+                                                                        Instagram
+                                </span>
+                                <i data-lucide="arrow-up-right" class="size-5 rtl:-scale-x-100" aria-hidden="true"></i>
+                                <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://mostaql.com/u/mohanad_olwan" target="_blank" rel="noopener noreferrer"
+                               class="card flex items-center justify-between gap-4 p-5 font-semibold transition hover:-translate-y-0.5 hover:shadow-lg">
+                                <span class="inline-flex items-center gap-3">
+                                                                            <i data-lucide="layers" class="size-5" aria-hidden="true"></i>
+                                                                        Mostaql
+                                </span>
+                                <i data-lucide="arrow-up-right" class="size-5 rtl:-scale-x-100" aria-hidden="true"></i>
+                                <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                    
+                    
+                                            <li>
+                            <a href="mailto:mohanadolwan10@gmail.com" class="card flex items-center gap-3 p-5 font-semibold transition hover:-translate-y-0.5 hover:shadow-lg">
+                                <i data-lucide="mail" class="size-5" aria-hidden="true"></i>
+                                <span dir="ltr">mohanadolwan10@gmail.com</span>
+                            </a>
+                        </li>
+                                                                <li>
+                            <a href="tel:0567603703" class="card flex items-center gap-3 p-5 font-semibold transition hover:-translate-y-0.5 hover:shadow-lg">
+                                <i data-lucide="phone" class="size-5" aria-hidden="true"></i>
+                                <span dir="ltr">0567603703</span>
+                            </a>
+                        </li>
+                                    </ul>
+            </div>
+
+            <form method="POST"
+                  action="/en/contact"
+                  class="card p-6 sm:p-9 lg:col-span-7"
+                  data-contact-form
+                  data-reveal
+                  novalidate
+                  data-msg-sending="Sending…"
+                  data-msg-success="Thank you! Your message has been received."
+                  data-msg-error="Something went wrong. Please check the form and try again."
+                  data-msg-throttled="Too many attempts. Please wait a minute and try again."
+                  data-msg-network="The message could not be sent. Please check your connection and try again."
+                  data-msg-expired="This page has expired. Please refresh it and try again."
+                  data-msg-required="This field is required."
+                  data-msg-invalid-email="Enter a valid email address, such as name@example.com."
+                  data-msg-too-short="Please write at least 10 characters.">
+                <input type="hidden" name="_token" value="9CIScwKi0gtN3Oe4RSw4yX4ww3Ck3wTrfS7POgzk" autocomplete="off">
+                <div data-form-status role="status" aria-live="polite" hidden></div>
+
+                                
+                <div class="grid gap-5 sm:grid-cols-2">
+                    <div>
+    <label for="contact-name" class="field-label">Name</label>
+
+            <input id="contact-name"
+               name="name"
+               type="text"
+               value=""
+               maxlength="100"
+               placeholder="Jane Doe"
+               class="input"
+               required
+                autocomplete="name"                               >
+    
+    <p class="field-error" data-error-for="name" role="alert"  hidden ></p>
+</div>
+                    <div>
+    <label for="contact-email" class="field-label">Email address</label>
+
+            <input id="contact-email"
+               name="email"
+               type="email"
+               value=""
+               maxlength="150"
+               placeholder="name@example.com"
+               class="input"
+               required
+                autocomplete="email"                 dir="ltr"                >
+    
+    <p class="field-error" data-error-for="email" role="alert"  hidden ></p>
+</div>
+                </div>
+
+                <div class="mt-5">
+                    <div>
+    <label for="contact-subject" class="field-label">Subject</label>
+
+            <input id="contact-subject"
+               name="subject"
+               type="text"
+               value=""
+               maxlength="150"
+               placeholder="What is this about?"
+               class="input"
+               required
+                                             >
+    
+    <p class="field-error" data-error-for="subject" role="alert"  hidden ></p>
+</div>
+                </div>
+
+                <div class="mt-5">
+                    <div>
+    <label for="contact-message" class="field-label">Message</label>
+
+            <textarea id="contact-message"
+                  name="message"
+                  rows="5"
+                  maxlength="3000"
+                  placeholder="Tell me a little about your project…"
+                  class="input"
+                  required
+                  ></textarea>
+    
+    <p class="field-error" data-error-for="message" role="alert"  hidden ></p>
+</div>
+                </div>
+
+                
+                <div class="hp-field" aria-hidden="true">
+                    <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+                </div>
+
+                <button type="submit" class="btn btn-primary mt-7 w-full sm:w-auto">
+                    <span class="spinner" data-spinner hidden aria-hidden="true"></span>
+                    <span data-label>Send message</span>
+                    <i data-lucide="send" class="size-4 rtl:-scale-x-100" aria-hidden="true"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer class="border-t border-line bg-bg-alt">
+    <div class="container-x py-14">
+        <div class="grid gap-10 md:grid-cols-12">
+            <div class="md:col-span-5">
+                <a href="/en/" class="inline-flex items-center gap-2 text-xl font-bold tracking-[0.18em]">
+                    <span dir="ltr">MOHANAD</span>
+                    <span class="size-2 rounded-full bg-pop ring-1 ring-fg/20" aria-hidden="true"></span>
+                </a>
+                <p class="mt-4 max-w-sm text-muted">Frontend web developer building modern, responsive websites.</p>
+            </div>
+
+            <nav class="md:col-span-3" aria-label="Footer navigation">
+                <h2 class="mb-4 text-sm font-semibold text-muted">Navigate</h2>
+                <ul class="space-y-2.5 font-medium">
+                    <li><a class="hover:underline" href="/en/#about">About</a></li>
+                    <li><a class="hover:underline" href="/en/#skills">Skills</a></li>
+                    <li><a class="hover:underline" href="/en/#projects">Projects</a></li>
+                    <li><a class="hover:underline" href="/en/#services">Services</a></li>
+                    <li><a class="hover:underline" href="/en/#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="md:col-span-4">
+                                    <h2 class="mb-4 text-sm font-semibold text-muted">Elsewhere</h2>
+                    <ul class="space-y-2.5 font-medium">
+                                                    <li>
+                                <a class="inline-flex items-center gap-2 hover:underline" href="https://github.com/mohanadolwan-ops" target="_blank" rel="noopener noreferrer">
+                                                                            <svg class="size-5 size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+</svg>
+                                                                        GitHub
+                                    <i data-lucide="arrow-up-right" class="size-4 rtl:-scale-x-100" aria-hidden="true"></i>
+                                    <span class="sr-only">(opens in a new tab)</span>
+                                </a>
+                            </li>
+                                                    <li>
+                                <a class="inline-flex items-center gap-2 hover:underline" href="https://www.instagram.com/mohanad__abed" target="_blank" rel="noopener noreferrer">
+                                                                            <svg class="size-5 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <rect x="3" y="3" width="18" height="18" rx="5.2"/>
+    <circle cx="12" cy="12" r="4.1"/>
+    <circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/>
+</svg>
+                                                                        Instagram
+                                    <i data-lucide="arrow-up-right" class="size-4 rtl:-scale-x-100" aria-hidden="true"></i>
+                                    <span class="sr-only">(opens in a new tab)</span>
+                                </a>
+                            </li>
+                                                    <li>
+                                <a class="inline-flex items-center gap-2 hover:underline" href="https://mostaql.com/u/mohanad_olwan" target="_blank" rel="noopener noreferrer">
+                                                                        Mostaql
+                                    <i data-lucide="arrow-up-right" class="size-4 rtl:-scale-x-100" aria-hidden="true"></i>
+                                    <span class="sr-only">(opens in a new tab)</span>
+                                </a>
+                            </li>
+                                            </ul>
+                
+                <h2 class="mb-3 mt-8 text-sm font-semibold text-muted">Language</h2>
+                <a href="/ar/" data-lang-switch hreflang="ar" lang="ar"
+                   class="btn btn-ghost !py-2" aria-label="Switch the site language to Arabic">
+                    <i data-lucide="languages" class="size-4" aria-hidden="true"></i>
+                    العربية
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-12 flex flex-col items-start justify-between gap-4 border-t border-line pt-6 text-sm text-muted sm:flex-row sm:items-center">
+            <p>© 2026 Mohanad Olwan. All rights reserved.</p>
+            <a href="#top" class="inline-flex items-center gap-2 font-medium text-fg hover:underline">
+                <i data-lucide="arrow-up" class="size-4" aria-hidden="true"></i>
+                Back to top
+            </a>
+        </div>
+    </div>
+</footer>
+<script>
+(function () {
+    const recipient = "mohanadolwan10@gmail.com";
+    const noticeText = "Your message is ready! Your email app will open to send it directly to mohanadolwan10@gmail.com.";
+    const directHint = "You can also email directly: ";
+
+    function bindStaticContact() {
+        const form = document.querySelector('[data-contact-form]');
+        if (!form) return;
+
+        // Intercept before the Laravel fetch handler so static visitors get an instant working email send.
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+
+            const t = form.dataset;
+            const status = form.querySelector('[data-form-status]');
+            const getVal = (n) => (form.elements[n]?.value || '').trim();
+            const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+            const clearField = (name) => {
+                const target = form.querySelector('[data-error-for="' + name + '"]');
+                const input = form.querySelector('[name="' + name + '"]');
+                if (target) { target.textContent = ''; target.hidden = true; }
+                input?.removeAttribute('aria-invalid');
+            };
+            const setField = (name, msg) => {
+                const target = form.querySelector('[data-error-for="' + name + '"]');
+                const input = form.querySelector('[name="' + name + '"]');
+                if (target) { target.textContent = msg; target.hidden = false; }
+                input?.setAttribute('aria-invalid', 'true');
+            };
+
+            ['name', 'email', 'subject', 'message'].forEach(clearField);
+            const errors = {};
+            if (!getVal('name')) errors.name = t.msgRequired;
+            if (!getVal('email')) errors.email = t.msgRequired;
+            else if (!emailRe.test(getVal('email'))) errors.email = t.msgInvalidEmail;
+            if (!getVal('subject')) errors.subject = t.msgRequired;
+            if (!getVal('message')) errors.message = t.msgRequired;
+            else if (getVal('message').length < 10) errors.message = t.msgTooShort;
+
+            if (Object.keys(errors).length) {
+                Object.entries(errors).forEach(([k, v]) => setField(k, v));
+                if (status) {
+                    status.textContent = t.msgError;
+                    status.hidden = false;
+                    status.className = 'alert mb-5 alert-error';
+                    status.setAttribute('role', 'alert');
+                }
+                form.querySelector('[aria-invalid="true"]')?.focus();
+                return;
+            }
+
+            if (getVal('website')) return;
+
+            const name = getVal('name');
+            const sender = getVal('email');
+            const subject = getVal('subject');
+            const message = getVal('message');
+            const body = message + '\n\n---\n' + name + ' (' + sender + ')';
+            const mailtoUrl = 'mailto:' + recipient + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+            if (status) {
+                status.className = 'alert mb-5 alert-success';
+                status.setAttribute('role', 'status');
+                status.hidden = false;
+                status.textContent = '';
+                const p = document.createElement('span');
+                p.textContent = noticeText + ' ' + directHint;
+                const a = document.createElement('a');
+                a.href = mailtoUrl;
+                a.textContent = recipient;
+                a.style.textDecoration = 'underline';
+                a.setAttribute('dir', 'ltr');
+                status.appendChild(p);
+                status.appendChild(a);
+            }
+
+            window.location.href = mailtoUrl;
+            form.reset();
+        }, true);
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bindStaticContact);
+    } else {
+        bindStaticContact();
+    }
+})();
+</script>
+</body>
+</html>
