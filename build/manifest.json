@@ -112,7 +112,7 @@
     "src": "node_modules/@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-latin-ext-700-normal.woff2"
   },
   "resources/css/app.css": {
-    "file": "assets/app-Cs3-XbGQ.css",
+    "file": "assets/app-B3QZsg7r.css",
     "name": "app",
     "names": [
       "app.css"
@@ -159,7 +159,7 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-B8QzHt5r.js",
+    "file": "assets/app-BB7p8t78.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
