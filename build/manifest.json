@@ -44,7 +44,7 @@
     "src": "node_modules/@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-vietnamese-wght-normal.woff2"
   },
   "resources/css/app.css": {
-    "file": "assets/app-Jevv8LGr.css",
+    "file": "assets/app-6hH_Eth7.css",
     "name": "app",
     "names": [
       "app.css"
@@ -74,7 +74,7 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-BB7p8t78.js",
+    "file": "assets/app-CpqJ95Dw.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
